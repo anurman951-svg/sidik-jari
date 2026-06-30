@@ -1,0 +1,20 @@
+[
+    {
+        "id": "CL001",
+        "nama": "Budi Santoso",
+        "visi": "Meningkatkan kesejahteraan dan prestasi mahasiswa",
+        "jumlah_suara": 0
+    },
+    {
+        "id": "CL002",
+        "nama": "Siti Aminah",
+        "visi": "Mewujudkan organisasi yang transparan dan inklusif",
+        "jumlah_suara": 0
+    },
+    {
+        "id": "CL003",
+        "nama": "Rudi Hermawan",
+        "visi": "Mendorong inovasi dan kreativitas mahasiswa",
+        "jumlah_suara": 1
+    }
+]
